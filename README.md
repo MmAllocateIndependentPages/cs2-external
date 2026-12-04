@@ -1,6 +1,6 @@
 # cs2-external
 
-extremely shitcoded external base for cs2 (counter-strike 2). nothing special, just a base to build on or learn from. auto-dumps all offsets at runtime by pattern scanning client.dll and walking source 2's schema system directly from memory. no hardcoded offsets, no dependency on external offset dumps. if valve updates cs2 and the schema field offsets change, it just works. if they change the actual instruction patterns in the binary, you'll need to update the sigs in `dumper.cpp`.
+extremely shitcoded external base for cs2. auto-dumps all offsets at runtime by pattern scanning client.dll and walking source 2's schema system directly from memory. if they change the patterns you need to update sigs in `dumper.cpp`.
 
 made for learning and research purposes. if you're trying to understand how external overlays, memory reading, runtime offset dumping, or entity iteration works in source 2, this is a decent starting point.
 
